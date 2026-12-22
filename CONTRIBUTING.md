@@ -43,4 +43,4 @@ The spec fills in the required fields of `codestyle.Spec`, the `scheme` module a
 
 ## Process
 
-Branches, commits, versions and the changelog follow the copies of the `git-commit`, `semver` and `common-changelog` skills in `.agents/skills/` and their policies in `docs/agents/`. Open each pull request into `develop`.
+Branches, commits, versions and the changelog follow the policies in [`docs/agents/`](https://github.com/a1exk-dev/codestyle-home/tree/main/docs/agents) of codestyle-home. Open each pull request into `develop`.
