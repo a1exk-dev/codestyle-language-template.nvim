@@ -21,4 +21,4 @@ After this plugin's first release on `main`, get it listed in awesome-neovim:
 
 ## Checks
 
-- Branch protection on `main` and `develop` requires five checks: the tests on Neovim 0.11.7 and stable, StyLua, and lua-language-server in `.github/workflows/ci.yml`, and `typos` in `.github/workflows/spelling.yml`. Before you add or remove a required check, ask the operator.
+- The rulesets of `main` and `develop` require five checks: the tests on Neovim 0.11.7 and stable, StyLua, and lua-language-server in `.github/workflows/ci.yml`, and `typos` in `.github/workflows/spelling.yml`. `main` also requires `source-branch` of `.github/workflows/source-branch.yml`, so it takes only `release/*` and `hotfix/*` branches. Before you add or remove a required check, ask the operator.

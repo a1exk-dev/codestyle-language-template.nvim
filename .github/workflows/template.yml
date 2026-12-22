@@ -118,6 +118,7 @@ jobs:
             .github/workflows/canary.yml \
             .github/workflows/release.yml \
             .github/workflows/auto-merge.yml \
+            .github/workflows/source-branch.yml \
             .github/scripts/release.sh \
             test/run.lua \
             test/deps.lua \
