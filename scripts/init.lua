@@ -26,6 +26,7 @@ local boilerplate = {
   ['.github/workflows/canary.yml'] = true,
   ['.github/workflows/release.yml'] = true,
   ['.github/workflows/auto-merge.yml'] = true,
+  ['.github/workflows/source-branch.yml'] = true,
   ['.github/scripts/release.sh'] = true,
   ['test/run.lua'] = true,
   ['test/deps.lua'] = true,
