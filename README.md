@@ -22,7 +22,6 @@ The template is itself a working plugin, for Tree-sitter query files on Neovim's
 - The spec, formatter and scheme modules of the sample plugin, with the required fields of the contract.
 - The test runner `test/run.lua`, which runs the Core's `codestyle.testing` over `test/corpus/` and `test/cases/`, with the dependencies that `test/deps.lua` pins.
 - The CI of the Core: the tests on Neovim 0.11, stable and nightly, StyLua, lua-language-server and typos, a weekly canary against the Core's `develop`, and the Auto-merge workflow.
-- The process skills `git-commit`, `semver` and `common-changelog` with their policies, as each codestyle repo keeps them.
 
 The decisions behind the template are in [home ADR-0003](https://github.com/a1exk-dev/codestyle-home/blob/main/docs/adr/0003-plugins-start-from-a-template-repo-with-vendored-corpus-tests.md).
 
