@@ -105,6 +105,7 @@ for _, path in ipairs(vim.api.nvim_get_runtime_file('lua/codestyle/languages/*.l
   local ok, spec = pcall(dofile, path)
   if ok and type(spec) == 'table' and type(spec.parsers) == 'table' then
     for _, names in pairs(spec.parsers) do
+      ---@param name string
       local found = vim.iter(names):any(function(name)
         return vim.treesitter.language.add(name) ~= nil
       end)
