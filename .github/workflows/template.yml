@@ -144,7 +144,7 @@ jobs:
           grep -qxF "  name = '$SAMPLE_NAME'," "lua/codestyle/languages/$SAMPLE_ID.lua" || error "the spec has no name $SAMPLE_NAME"
           grep -qxF "# codestyle-$SAMPLE_ID.nvim" README.md || error "README.md is not the plugin's"
           grep -qF "'$SAMPLE_OWNER/codestyle-$SAMPLE_ID.nvim'" README.md || error "README.md does not install $SAMPLE_OWNER/codestyle-$SAMPLE_ID.nvim"
-          grep -qF "'a1exk-dev/codestyle.nvim'" README.md || error "README.md does not depend on the Core"
+          grep -qxF "  'a1exk-dev/codestyle.nvim'," README.md || error "the lazy.nvim spec of README.md does not have the Core as its entry"
           [[ "$(cat CHANGELOG.md)" == '# Changelog' ]] || error "CHANGELOG.md is not only # Changelog"
           grep -qxF "Copyright (c) $(date +%Y) $SAMPLE_AUTHOR" LICENSE || error "LICENSE has no line for $SAMPLE_AUTHOR"
           [[ "$(git rev-parse HEAD)" == "$(git -C "$TEMPLATE" rev-parse HEAD)" ]] || error "init.lua made a commit"
