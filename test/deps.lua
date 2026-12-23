@@ -13,7 +13,7 @@ return {
     -- `CODESTYLE_CORE_DIR` replaces it, for the canary and the Core's CI.
     name = 'codestyle.nvim',
     url = 'https://github.com/a1exk-dev/codestyle.nvim',
-    ref = 'v0.1.0',
+    ref = 'v0.3.0',
   },
   {
     -- Installs a parser that Neovim does not bundle; its lockfile pins the

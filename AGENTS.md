@@ -4,8 +4,7 @@ A Language Plugin of [codestyle.nvim](https://github.com/a1exk-dev/codestyle.nvi
 
 ## Knowledge
 
-- Before you examine or change this repo, read `CONTRIBUTING.md`, the Core's `GLOSSARY.md` for the project terms, and the Core's contract in `lua/codestyle/types.lua`. Obey the Core ADRs and home ADR-0003 that `CONTRIBUTING.md` links, because each ADR records a decision that the code does not show.
-- Never edit `test/corpus/` by hand: the Core dev script writes it.
+- Before you examine or change this repo, read `CONTRIBUTING.md`, the Core's `GLOSSARY.md` for the project terms, and the Core's contract in `lua/codestyle/types.lua`. Obey the Core ADRs and the home ADRs that `CONTRIBUTING.md` links, because each ADR records a decision that the code does not show.
 
 ## Release
 
