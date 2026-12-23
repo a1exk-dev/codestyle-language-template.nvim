@@ -5,8 +5,8 @@ This repo is a Language Plugin of [codestyle.nvim](https://github.com/a1exk-dev/
 ## Layout
 
 - `lua/codestyle/languages/<id>.lua`: the spec. `lua/codestyle/languages/<id>/formatter.lua` and `scheme.lua`: the modules that the Core loads on first use ([Core ADR-0007](https://github.com/a1exk-dev/codestyle.nvim/blob/main/docs/adr/0007-language-plugins-are-runtimepath-specs-with-lazy-lua-modules.md)).
-- `test/cases/<name>/`: hand-written cases, each with `input.<ext>`, `output.<ext>`, a `codestyle.json` with the stored values of the language, and an optional `range` file with the first and last line to format. A case with a `scheme.xml` checks the Scheme XML import instead: the import must give exactly the values of `codestyle.json`. Write each case from the behaviour that the plugin declares, and copy nothing from the Research Corpus ([home ADR-0011](https://github.com/a1exk-dev/codestyle-home/blob/main/docs/adr/0011-no-public-repo-keeps-the-research-corpus.md)).
-- `test/expected_failures.lua`: the only list of cases that are permitted to fail, each with its reason.
+- `test/cases/<name>/`: hand-written cases, each with `input.<ext>`, `output.<ext>`, a `codestyle.json` with the stored values of the language, and an optional `range` file with the first and last line to format. A case with a `scheme.xml` checks the Scheme XML import instead: the import must give exactly the values of `codestyle.json`. Write each case from the behaviour that the plugin declares. Copy nothing from the Research Corpus ([home ADR-0011](https://github.com/a1exk-dev/codestyle-home/blob/main/docs/adr/0011-no-public-repo-keeps-the-research-corpus.md)).
+- `test/expected_failures.lua`: the only list of expected failures, each with its reason.
 
 ## Checks
 

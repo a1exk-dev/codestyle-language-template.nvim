@@ -4,7 +4,8 @@
 
 ### Changed
 
-- Test only with the hand-written cases of `test/cases/`, without the vendored corpus, and pin the Core to v0.3.0 (Aliaksandr Katkou)
+- Test only with the hand-written cases of `test/cases/` ([#8](https://github.com/a1exk-dev/codestyle-language-template.nvim/pull/8)) (Aliaksandr Katkou)
+- Pin the Core to v0.3.0 ([#8](https://github.com/a1exk-dev/codestyle-language-template.nvim/pull/8)) (Aliaksandr Katkou)
 
 ### Added
 
