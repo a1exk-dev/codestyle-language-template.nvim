@@ -5,8 +5,8 @@
 --
 -- It clones the pinned dependencies of `test/deps.lua` into `.tests/`,
 -- installs each parser of the specs that Neovim lacks, and runs the Core's
--- `codestyle.testing` over `test/corpus/` and `test/cases/`. The exit status
--- is non-zero when a result is unexpected.
+-- `codestyle.testing` over `test/cases/`. The exit status is non-zero when a
+-- result is unexpected.
 --
 --   nvim --headless -l test/run.lua --deps
 --
@@ -123,7 +123,6 @@ end
 
 require('codestyle.testing').main({
   language = language,
-  corpus_dir = root .. '/test/corpus',
   cases_dir = root .. '/test/cases',
   expected_failures = dofile(root .. '/test/expected_failures.lua'),
 })
